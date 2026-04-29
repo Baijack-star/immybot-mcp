@@ -1,3 +1,16 @@
+# 1.0.0 (2026-04-29)
+
+
+### Bug Fixes
+
+* resolve TypeScript type issues for CI compatibility ([628d443](https://github.com/wyre-technology/immybot-mcp/commit/628d443a61e7d1150848062f2dfea2ea7da08a14))
+* use mock client for build compatibility until SDK is published ([3d50a1d](https://github.com/wyre-technology/immybot-mcp/commit/3d50a1d31473d0456f729e05dc5b9e1333c857f3))
+
+
+### Features
+
+* initial scaffold for immybot-mcp with full domain coverage ([6ff1fe3](https://github.com/wyre-technology/immybot-mcp/commit/6ff1fe3132acfadadf985feac06250244cd21dd1))
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
