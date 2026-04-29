@@ -71,15 +71,17 @@ describe('Domain Handlers', () => {
     it('should handle deployments list', async () => {
       const result = await deploymentsHandler.handleCall('immybot_deployments_list', {});
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Found 1 deployments');
-      expect(result.content[0].text).toContain('Test Deployment');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Found 1 deployments');
+      expect(content.text).toContain('Test Deployment');
     });
 
     it('should handle deployments get', async () => {
       const result = await deploymentsHandler.handleCall('immybot_deployments_get', { deploymentId: 1 });
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Test Deployment');
-      expect(result.content[0].text).toContain('Software ID: 100');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Test Deployment');
+      expect(content.text).toContain('Software ID: 100');
     });
   });
 
@@ -94,15 +96,17 @@ describe('Domain Handlers', () => {
     it('should handle scripts list', async () => {
       const result = await scriptsHandler.handleCall('immybot_scripts_list', {});
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Found 1 scripts');
-      expect(result.content[0].text).toContain('Test Script');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Found 1 scripts');
+      expect(content.text).toContain('Test Script');
     });
 
     it('should handle scripts get', async () => {
       const result = await scriptsHandler.handleCall('immybot_scripts_get', { scriptId: 1 });
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Test Script');
-      expect(result.content[0].text).toContain('Language: PowerShell');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Test Script');
+      expect(content.text).toContain('Language: PowerShell');
     });
   });
 
@@ -117,15 +121,17 @@ describe('Domain Handlers', () => {
     it('should handle tenants list', async () => {
       const result = await tenantsHandler.handleCall('immybot_tenants_list', {});
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Found 1 tenants');
-      expect(result.content[0].text).toContain('Test Tenant');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Found 1 tenants');
+      expect(content.text).toContain('Test Tenant');
     });
 
     it('should handle tenants get', async () => {
       const result = await tenantsHandler.handleCall('immybot_tenants_get', { tenantId: 1 });
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Test Tenant');
-      expect(result.content[0].text).toContain('Status: Active');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Test Tenant');
+      expect(content.text).toContain('Status: Active');
     });
   });
 
@@ -140,15 +146,17 @@ describe('Domain Handlers', () => {
     it('should handle maintenance sessions list', async () => {
       const result = await maintenanceSessionsHandler.handleCall('immybot_maintenance_sessions_list', {});
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Found 1 maintenance sessions');
-      expect(result.content[0].text).toContain('Session ID 1');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Found 1 maintenance sessions');
+      expect(content.text).toContain('Session ID 1');
     });
 
     it('should handle maintenance sessions get', async () => {
       const result = await maintenanceSessionsHandler.handleCall('immybot_maintenance_sessions_get', { sessionId: 1 });
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Maintenance Session ID: 1');
-      expect(result.content[0].text).toContain('Status: Completed');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Maintenance Session ID: 1');
+      expect(content.text).toContain('Status: Completed');
     });
   });
 
@@ -163,15 +171,17 @@ describe('Domain Handlers', () => {
     it('should handle tasks list', async () => {
       const result = await tasksHandler.handleCall('immybot_tasks_list', {});
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Found 1 tasks');
-      expect(result.content[0].text).toContain('Test Task');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Found 1 tasks');
+      expect(content.text).toContain('Test Task');
     });
 
     it('should handle tasks get', async () => {
       const result = await tasksHandler.handleCall('immybot_tasks_get', { taskId: 1 });
       expect(result.isError).toBe(undefined);
-      expect(result.content[0].text).toContain('Test Task');
-      expect(result.content[0].text).toContain('Type: SoftwareInstall');
+      const content = result.content[0] as { type: 'text'; text: string };
+      expect(content.text).toContain('Test Task');
+      expect(content.text).toContain('Type: SoftwareInstall');
     });
   });
 });

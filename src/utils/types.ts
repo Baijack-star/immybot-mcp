@@ -1,12 +1,7 @@
-import type { Tool, CallToolRequest } from '@modelcontextprotocol/sdk/types.js';
+import type { Tool, CallToolRequest, CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 
-/**
- * Result from a tool call
- */
-export interface CallToolResult {
-  content: Array<{ type: 'text'; text: string } | { type: 'image'; data: string; mimeType: string }>;
-  isError?: boolean;
-}
+// Re-export the official CallToolResult type
+export type { CallToolResult };
 
 /**
  * Extra data for request handlers

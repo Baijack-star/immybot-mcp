@@ -88,7 +88,7 @@ async function handleCall(
       currentState = domain as NavigationState;
       logger.info('Navigated to domain', { domain });
 
-      const domainDescriptions = {
+      const domainDescriptions: Record<string, string> = {
         computers: 'Device and endpoint management',
         software: 'Application and package management',
         deployments: 'Software deployment configuration',
