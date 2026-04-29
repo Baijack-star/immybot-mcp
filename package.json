@@ -29,8 +29,7 @@
     "url": "https://github.com/wyre-technology/immybot-mcp.git"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "@wyre-technology/node-immybot": "^0.1.0"
+    "@modelcontextprotocol/sdk": "^1.29.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
